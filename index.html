@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The New York Times - Breaking News, US News, World News and Videos</title>
+<meta name="description" content="Live news, investigations, opinion, photos and video by the journalists of The New York Times from more than 150 countries around the world.">
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH5wQQEQoSMkXWBwAAAB1pVFh0Q29tbWVudAAAAAAAQ3JlYXRlZCB3aXRoIEdJTVBkLmUHAAAA5klEQVRYw+2XMQ6CMBRAX6FxYDAhJi5uTi4uLi4uLi7uLi7uLi5OJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYm" />
+<link rel="stylesheet" href="styles/main.css">
+<link rel="stylesheet" href="styles/components.css">
+<link rel="stylesheet" href="styles/sections.css">
+</head>
+<body>
+  <!-- Top utility bar -->
+  <div class="utility-bar">
+    <div class="utility-inner">
+      <div class="utility-left">
+        <span class="util-date">Wednesday, August 13, 2026</span>
+        <span class="util-divider">|</span>
+        <span class="util-weather"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg> 78°</span>
+      </div>
+      <div class="utility-right">
+        <a href="#" class="util-link">Today's Paper</a>
+        <a href="#" class="util-link">Games</a>
+        <a href="#" class="util-link">Cooking</a>
+        <a href="#" class="util-link">Wirecutter</a>
+        <a href="#" class="util-link">The Athletic</a>
+        <span class="util-divider">|</span>
+        <a href="#" class="util-btn">Log In</a>
+        <a href="#" class="util-btn util-btn-primary">Subscribe</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Header / Masthead -->
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="masthead-left">
+        <button class="hamburger-btn" aria-label="Open navigation menu">
+          <span></span><span></span><span></span>
+        </button>
+        <button class="search-btn" aria-label="Search">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </button>
+      </div>
+      <div class="masthead-logo">
+        <a href="#" aria-label="The New York Times">
+          <svg class="nyt-logo" viewBox="0 0 184 25" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+            <text x="0" y="22" font-family="'Times New Roman', Times, serif" font-size="22" font-weight="900" letter-spacing="-0.5">The New York Times</text>
+          </svg>
+        </a>
+      </div>
+      <div class="masthead-right">
+        <a href="#" class="mas-link">Subscribe for $0.50/week</a>
+        <a href="#" class="mas-btn">Subscribe</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Section Navigation -->
+  <nav class="section-nav" aria-label="Sections">
+    <div class="section-nav-inner">
+      <ul class="section-nav-list">
+        <li><a href="#" class="sn-link sn-active">U.S.</a></li>
+        <li><a href="#" class="sn-link">World</a></li>
+        <li><a href="#" class="sn-link">Business</a></li>
+        <li><a href="#" class="sn-link">Arts</a></li>
+        <li><a href="#" class="sn-link">Lifestyle</a></li>
+        <li><a href="#" class="sn-link">Opinion</a></li>
+        <li><a href="#" class="sn-link">Audio</a></li>
+        <li><a href="#" class="sn-link">Games</a></li>
+        <li><a href="#" class="sn-link">Cooking</a></li>
+        <li><a href="#" class="sn-link">Wirecutter</a></li>
+        <li><a href="#" class="sn-link">The Athletic</a></li>
+      </ul>
+      <button class="sn-scroll-btn sn-scroll-right" aria-label="Scroll sections right">›</button>
+    </div>
+  </nav>
+
+  <!-- Breaking News Banner -->
+  <div class="breaking-banner">
+    <div class="breaking-inner">
+      <span class="breaking-label">Breaking News</span>
+      <a href="#" class="breaking-link">Senate passes sweeping infrastructure bill after weeks of bipartisan negotiations; President expected to sign this afternoon</a>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <div class="content-wrapper">
+
+      <!-- TOP STORIES GRID -->
+      <section class="top-stories" aria-label="Top Stories">
+        <div class="ts-grid">
+
+          <!-- Lead Story (spans 3 cols) -->
+          <article class="ts-lead">
+            <div class="ts-lead-image">
+              <img src="images/lead-story.jpg" alt="Aerial view of Capitol building during infrastructure vote" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+              <div class="img-placeholder img-placeholder-lead" style="display:flex">
+                <div class="placeholder-inner">
+                  <div class="ph-icon">📷</div>
+                  <div class="ph-credit">Photo: Doug Mills/The New York Times</div>
+                </div>
+              </div>
+              <figcaption class="img-caption">The Senate chamber during the final vote on the sweeping infrastructure legislation on Tuesday night.</figcaption>
+            </div>
+            <div class="ts-lead-content">
+              <a href="#" class="section-tag">U.S. Politics</a>
+              <h1 class="ts-lead-headline">Senate Passes $1.2 Trillion Infrastructure Bill in Rare Bipartisan Victory</h1>
+              <p class="ts-lead-summary">The legislation, which cleared the chamber 69 to 30, represents the most significant investment in American roads, bridges, broadband and rail in decades, and now heads to the President's desk.</p>
+              <div class="byline">
+                <span>By <a href="#">Emily Cochrane</a> and <a href="#">Nicholas Fandos</a></span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Second column stories -->
+          <div class="ts-col-2">
+            <article class="ts-story ts-story-top">
+              <div class="ts-story-image">
+                <img src="images/story2.jpg" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                <div class="img-placeholder" style="display:flex"><div class="placeholder-inner"><div class="ph-icon">🌍</div></div></div>
+              </div>
+              <div class="ts-story-content">
+                <a href="#" class="section-tag">World</a>
+                <h2 class="ts-story-headline">Wildfires Sweep Through Southern Europe as Heat Wave Reaches Record Levels</h2>
+                <p class="ts-story-summary">Thousands were evacuated from parts of Greece, Italy and Spain as temperatures climbed above 115 degrees Fahrenheit, testing the limits of emergency services.</p>
+                <div class="byline"><span>By <a href="#">Matina Stevis-Gridneff</a></span></div>
+              </div>
+            </article>
+
+            <div class="ts-divider"></div>
+
+            <article class="ts-story">
+              <div class="ts-story-content">
+                <a href="#" class="section-tag">Business</a>
+                <h2 class="ts-story-headline-sm">Fed Signals Possible Rate Cuts Later This Year as Inflation Cools</h2>
+                <div class="byline"><span>By <a href="#">Jeanna Smialek</a></span></div>
+              </div>
+            </article>
+
+            <div class="ts-divider"></div>
+
+            <article class="ts-story">
+              <div class="ts-story-content">
+                <a href="#" class="section-tag">Technology</a>
+                <h2 class="ts-story-headline-sm">A.I. Companies Face New Pressure From Lawmakers Over Data Privacy Rules</h2>
+                <div class="byline"><span>By <a href="#">Cecilia Kang</a></span></div>
+              </div>
+            </article>
+
+            <div class="ts-divider"></div>
+
+            <article class="ts-story">
+              <div class="ts-story-content">
+                <a href="#" class="section-tag">Climate</a>
+                <h2 class="ts-story-headline-sm">Scientists Report Accelerating Glacier Melt in Greenland, Raising Sea Level Fears</h2>
+                <div class="byline"><span>By <a href="#">Henry Fountain</a></span></div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Third column stories -->
+          <div class="ts-col-3">
+            <article class="ts-story">
+              <div class="ts-story-image">
+                <img src="images/story3.jpg" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                <div class="img-placeholder" style="display:flex"><div class="placeholder-inner"><div class="ph-icon">🏥</div></div></div>
+              </div>
+              <div class="ts-story-content">
+                <a href="#" class="section-tag">Health</a>
+                <h2 class="ts-story-headline-sm">New Study Links Ultra-Processed Foods to Higher Risk of Early Death</h2>
+                <p class="ts-story-summary-sm">Researchers found that people who ate the most highly packaged foods had a 19 percent higher risk of dying prematurely.</p>
+                <div class="byline"><span>By <a href="#">Anahad O'Connor</a></span></div>
+              </div>
+            </article>
+
+            <div class="ts-divider"></div>
+
+            <article class="ts-story">
+              <div class="ts-story-content">
+                <a href="#" class="section-tag">Sports</a>
+                <h2 class="ts-story-headline-sm">Olympics Officials Warn of Doping Violations Ahead of Paris Games Review</h2>
+                <div class="byline"><span>By <a href="#">Christopher Clarey</a></span></div>
+              </div>
+            </article>
+
+            <div class="ts-divider"></div>
+
+            <div class="newsletter-promo">
+              <div class="np-header">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                <span class="np-label">The Morning</span>
+              </div>
+              <p class="np-desc">Make sense of the day's news and ideas. David Leonhardt and Times journalists guide you through what's happening — and why it matters.</p>
+              <a href="#" class="np-btn">Sign Up</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- HORIZONTAL RULE WITH AD -->
+      <div class="section-divider-rule">
+        <div class="ad-placeholder">
+          <span class="ad-label">ADVERTISEMENT</span>
+          <div class="ad-content">
+            <div class="ad-inner">Subscribe to The New York Times — All the news that's fit to print, digitally.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CONTENT ROW: Main well + Sidebar -->
+      <div class="content-row">
+        <div class="main-well">
+
+          <!-- MORE TOP STORIES -->
+          <section class="more-stories" aria-label="More Top Stories">
+            <div class="mts-header">
+              <h3 class="mts-label">More Top Stories</h3>
+            </div>
+            <div class="mts-grid">
+              <article class="mts-item">
+                <div class="mts-image">
+                  <img src="" alt="" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                  <div class="img-placeholder" style="display:flex"><div class="placeholder-inner"><div class="ph-icon">⚖️</div></div></div>
+                </div>
+                <a href="#" class="section-tag">Law</a>
+                <h3 class="mts-headline">Supreme Court Agrees to Hear Case on Abortion Pill Access This Term</h3>
+                <div class="byline"><span>By <a href="#">Adam Liptak</a></span></div>
+              </article>
+
+              <article class="mts-item">
+                <div class="mts-image">
+                  <img src="" alt="" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                  <div class="img-placeholder" style="display:flex"><div class="placeholder-inner"><div class="ph-icon">🏙️</div></div></div>
+                </div>
+                <a href="#" class="section-tag">New York</a>
+                <h3 class="mts-headline">New York City Announces Plan to Convert Vacant Office Towers Into Affordable Housing</h3>
+                <div class="byline"><span>By <a href="#">Dana Rubinstein</a></span></div>
+              </article>
+
+              <article class="mts-item">
+                <div class="mts-image">
+                  <img src="" alt="" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                  <div class="img-placeholder" style="display:flex"><div class="placeholder-inner"><div class="ph-icon">🌐</div></div></div>
+                </div>
+                <a href="#" class="section-tag">International</a>
+                <h3 class="mts-headline">Ukraine Advances on Eastern Flank as Russian Supply Lines Face Disruption</h3>
+                <div class="byline"><span>By <a href="#">Andrew E. Kramer</a></span></div>
+              </article>
+
+              <article class="mts-item">
+                <div class="mts-image">
+                  <img src="" alt="" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                  <div class="img-placeholder" style="display:flex"><div class="placeholder-inner"><div class="ph-icon">🔬</div></div></div>
+                </div>
+                <a href="#" class="section-tag">Science</a>
+                <h3 class="mts-headline">NASA Telescope Captures Earliest Known Galaxy, Rewriting Timeline of the Universe</h3>
+                <div class="byline"><span>By <a href="#">Dennis Overbye</a></span></div>
+              </article>
+            </div>
+          </section>
+
+          <div class="well-divider"></div>
+
+          <!-- OPINION SECTION -->
+          <section class="opinion-section" aria-label="Opinion">
+            <div class="section-header">
+              <h2 class="section-title">Opinion</h2>
+              <a href="#" class="section-more">More in Opinion »</a>
+            </div>
+            <div class="opinion-grid">
+              <article class="opinion-item opinion-item-lead">
+                <div class="opinion-author-block">
+                  <div class="opinion-avatar">
+                    <div class="avatar-placeholder" style="background:#C8A96E">TF</div>
+                  </div>
+                  <div class="opinion-author-info">
+                    <span class="opinion-author-name">Thomas L. Friedman</span>
+                    <span class="opinion-label">Op-Ed Columnist</span>
+                  </div>
+                </div>
+                <h3 class="opinion-headline">The Infrastructure Bill Is Good. Paying Attention to It Is Better.</h3>
+                <p class="opinion-summary">Bipartisan victories don't happen often. Understanding why this one did — and how to build on it — matters more than the celebration.</p>
+              </article>
+
+              <article class="opinion-item">
+                <div class="opinion-author-block">
+                  <div class="opinion-avatar">
+                    <div class="avatar-placeholder" style="background:#7B9E6B">MG</div>
+                  </div>
+                  <div class="opinion-author-info">
+                    <span class="opinion-author-name">Michelle Goldberg</span>
+                    <span class="opinion-label">Op-Ed Columnist</span>
+                  </div>
+                </div>
+                <h3 class="opinion-headline">What the Abortion Rights Movement Gets Right</h3>
+              </article>
+
+              <article class="opinion-item">
+                <div class="opinion-author-block">
+                  <div class="opinion-avatar">
+                    <div class="avatar-placeholder" style="background:#6B7B9E">DL</div>
+                  </div>
+                  <div class="opinion-author-info">
+                    <span class="opinion-author-name">David Brooks</span>
+                    <span class="opinion-label">Op-Ed Columnist</span>
+                  </div>
+                </div>
+                <h3 class="opinion-headline">The Death of Character</h3>
+              </article>
+
+              <article class="opinion-item">
+                <div class="opinion-author-block">
+                  <div class="opinion-avatar">
+                    <div class="avatar-placeholder" style="background:#9E6B6B">GC</div>
+                  </div>
+                  <div class="opinion-author-info">
+                    <span class="opinion-author-name">Gail Collins</span>
+                    <span class="opinion-label">Op-Ed Columnist</span>
+                  </div>
+                </div>
+                <h3 class="opinion-headline">A Country That Actually Works</h3>
+              </article>
+            </div>
+
+            <!-- Editorial Board -->
+            <div class="editorial-board">
+              <div class="eb-tag">The Editorial Board</div>
+              <h3 class="eb-headline">Congress Needs to Fix the Debt Ceiling, Once and for All</h3>
+              <p class="eb-summary">The recurring standoffs over the nation's borrowing limit are destructive — and entirely avoidable.</p>
+            </div>
+          </section>
+
+          <div class="well-divider"></div>
+
+          <!-- ARTS SECTION -->
+          <section class="arts-section" aria-label="Arts">
+            <div class="section-header">
+              <h2 class="section-title">Arts &amp; Culture</h2>
+              <a href="#" class="section-more">More in Arts »</a>
+            </div>
+            <div class="arts-grid">
+              <article class="arts-item arts-item-lead">
+                <div class="arts-image">
+                  <div class="img-placeholder" style="display:flex;min-height:200px"><div class="placeholder-inner"><div class="ph-icon">🎭</div></div></div>
+                </div>
+                <a href="#" class="section-tag">Theater</a>
+                <h3 class="arts-headline">Broadway's Most Anticipated Revival Opens to Standing Ovations</h3>
+                <p class="arts-summary">The new production of "A Chorus Line" draws from a star-studded ensemble that redefines the classic for the current era.</p>
+                <div class="byline"><span>By <a href="#">Jesse Green</a></span></div>
+              </article>
+
+              <article class="arts-item">
+                <div class="arts-image">
+                  <div class="img-placeholder" style="display:flex;min-height:140px"><div class="placeholder-inner"><div class="ph-icon">🎵</div></div></div>
+                </div>
+                <a href="#" class="section-tag">Music</a>
+                <h3 class="arts-headline-sm">Taylor Swift Announces Stadium Tour Extension Through 2027</h3>
+                <div class="byline"><span>By <a href="#">Jon Pareles</a></span></div>
+              </article>
+
+              <article class="arts-item">
+                <div class="arts-image">
+                  <div class="img-placeholder" style="display:flex;min-height:140px"><div class="placeholder-inner"><div class="ph-icon">🎬</div></div></div>
+                </div>
+                <a href="#" class="section-tag">Film</a>
+                <h3 class="arts-headline-sm">Cannes Selects: The Films That Will Define This Year's Awards Season</h3>
+                <div class="byline"><span>By <a href="#">A.O. Scott</a></span></div>
+              </article>
+            </div>
+          </section>
+
+          <div class="well-divider"></div>
+
+          <!-- SCIENCE SECTION -->
+          <section class="science-section" aria-label="Science &amp; Technology">
+            <div class="section-header">
+              <h2 class="section-title">Science &amp; Technology</h2>
+              <a href="#" class="section-more">More in Science »</a>
+            </div>
+            <div class="four-col-grid">
+              <article class="fcg-item">
+                <div class="img-placeholder" style="display:flex;min-height:120px"><div class="placeholder-inner"><div class="ph-icon">🚀</div></div></div>
+                <a href="#" class="section-tag">Space</a>
+                <h3 class="fcg-headline">SpaceX Achieves Milestone With Fully Reusable Starship Landing</h3>
+                <div class="byline"><span>By <a href="#">Kenneth Chang</a></span></div>
+              </article>
+              <article class="fcg-item">
+                <div class="img-placeholder" style="display:flex;min-height:120px"><div class="placeholder-inner"><div class="ph-icon">🧬</div></div></div>
+                <a href="#" class="section-tag">Health</a>
+                <h3 class="fcg-headline">Gene-Editing Therapy Shows Promise in Treating Sickle Cell Disease in Trial</h3>
+                <div class="byline"><span>By <a href="#">Apoorva Mandavilli</a></span></div>
+              </article>
+              <article class="fcg-item">
+                <div class="img-placeholder" style="display:flex;min-height:120px"><div class="placeholder-inner"><div class="ph-icon">🤖</div></div></div>
+                <a href="#" class="section-tag">A.I.</a>
+                <h3 class="fcg-headline">The New A.I. Arms Race: Why Every Tech Giant Is Betting Billions</h3>
+                <div class="byline"><span>By <a href="#">Cade Metz</a></span></div>
+              </article>
+              <article class="fcg-item">
+                <div class="img-placeholder" style="display:flex;min-height:120px"><div class="placeholder-inner"><div class="ph-icon">🌡️</div></div></div>
+                <a href="#" class="section-tag">Climate</a>
+                <h3 class="fcg-headline">Ocean Temperatures Hit Historical Record for Third Consecutive Year</h3>
+                <div class="byline"><span>By <a href="#">Somini Sengupta</a></span></div>
+              </article>
+            </div>
+          </section>
+
+          <div class="well-divider"></div>
+
+          <!-- WORLD SECTION -->
+          <section class="world-section" aria-label="World">
+            <div class="section-header">
+              <h2 class="section-title">World</h2>
+              <a href="#" class="section-more">More in World »</a>
+            </div>
+            <div class="world-grid">
+              <article class="world-item world-lead">
+                <div class="img-placeholder" style="display:flex;min-height:250px"><div class="placeholder-inner"><div class="ph-icon">🗺️</div></div></div>
+                <a href="#" class="section-tag">Middle East</a>
+                <h3 class="world-headline">Gaza Ceasefire Talks Resume in Cairo as Both Sides Cite Progress</h3>
+                <p class="world-summary">American and Egyptian mediators resumed intensive negotiations on Wednesday, with both sides indicating a deal could be closer than at any point in the past year.</p>
+                <div class="byline"><span>By <a href="#">Patrick Kingsley</a> and <a href="#">Isabel Kershner</a></span></div>
+              </article>
+              <div class="world-side">
+                <article class="world-item-sm">
+                  <div class="img-placeholder" style="display:flex;min-height:90px"><div class="placeholder-inner"><div class="ph-icon">🇬🇧</div></div></div>
+                  <a href="#" class="section-tag">Britain</a>
+                  <h3 class="world-headline-sm">U.K. Election: Labour Claims Landslide Victory in Parliamentary Vote</h3>
+                  <div class="byline"><span>By <a href="#">Stephen Castle</a></span></div>
+                </article>
+                <div class="ts-divider"></div>
+                <article class="world-item-sm">
+                  <div class="img-placeholder" style="display:flex;min-height:90px"><div class="placeholder-inner"><div class="ph-icon">🇨🇳</div></div></div>
+                  <a href="#" class="section-tag">China</a>
+                  <h3 class="world-headline-sm">Beijing Signals Economic Stimulus Amid Slowing Growth Figures</h3>
+                  <div class="byline"><span>By <a href="#">Keith Bradsher</a></span></div>
+                </article>
+                <div class="ts-divider"></div>
+                <article class="world-item-sm">
+                  <a href="#" class="section-tag">Africa</a>
+                  <h3 class="world-headline-sm">Sudan Conflict Draws Warnings of Humanitarian Crisis From Aid Groups</h3>
+                  <div class="byline"><span>By <a href="#">Declan Walsh</a></span></div>
+                </article>
+              </div>
+            </div>
+          </section>
+
+        </div><!-- end main-well -->
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+          <!-- Most Popular -->
+          <div class="sidebar-module">
+            <div class="sm-header">
+              <h3 class="sm-title">Most Popular</h3>
+            </div>
+            <ol class="popular-list">
+              <li class="popular-item">
+                <a href="#" class="popular-link">The Secret to a Perfect Roast Chicken? Leave It Alone.</a>
+              </li>
+              <li class="popular-item">
+                <a href="#" class="popular-link">These Cities Are Running Out of Water. Here's a Map.</a>
+              </li>
+              <li class="popular-item">
+                <a href="#" class="popular-link">Senate's Infrastructure Vote: What's In the Bill, and What Isn't</a>
+              </li>
+              <li class="popular-item">
+                <a href="#" class="popular-link">A Neuroscientist Explains What Screens Are Doing to Children's Brains</a>
+              </li>
+              <li class="popular-item">
+                <a href="#" class="popular-link">Opinion: The Inflation Numbers Don't Lie. Your Instincts Might.</a>
+              </li>
+              <li class="popular-item">
+                <a href="#" class="popular-link">He Spent 20 Years Building a Tiny House. Now He Can't Stop Moving Into New Ones.</a>
+              </li>
+              <li class="popular-item">
+                <a href="#" class="popular-link">Why Europe's Heat Waves Are Getting Worse—and What Can Be Done</a>
+              </li>
+              <li class="popular-item">
+                <a href="#" class="popular-link">The Quiet Revolution Happening Inside Your Doctor's Office</a>
+              </li>
+              <li class="popular-item">
+                <a href="#" class="popular-link">Book Review: A New Novel About the Last Days of a Marriage</a>
+              </li>
+              <li class="popular-item">
+                <a href="#" class="popular-link">A.I. Can Now Write Your Emails. Can It Write Your Apology?</a>
+              </li>
+            </ol>
+          </div>
+
+          <!-- Ad Placeholder -->
+          <div class="sidebar-ad">
+            <div class="ad-label">ADVERTISEMENT</div>
+            <div class="sidebar-ad-inner">
+              <div class="sa-logo">NYT</div>
+              <p class="sa-text">Get full access to the Times — unlimited articles, cooking, games and more.</p>
+              <a href="#" class="sa-btn">Subscribe Now</a>
+            </div>
+          </div>
+
+          <!-- Editors' Picks -->
+          <div class="sidebar-module">
+            <div class="sm-header">
+              <h3 class="sm-title">Editors' Picks</h3>
+            </div>
+            <div class="editors-picks">
+              <article class="ep-item">
+                <div class="ep-image">
+                  <div class="img-placeholder" style="display:flex;min-height:65px;min-width:65px;width:65px;flex-shrink:0"><div class="placeholder-inner" style="font-size:1.4rem"><div class="ph-icon">🍕</div></div></div>
+                </div>
+                <div class="ep-content">
+                  <h4 class="ep-headline">The Perfect Slice: New York's Best Pizzerias, Ranked</h4>
+                  <div class="byline"><span>By <a href="#">Nikita Richardson</a></span></div>
+                </div>
+              </article>
+              <div class="ts-divider"></div>
+              <article class="ep-item">
+                <div class="ep-image">
+                  <div class="img-placeholder" style="display:flex;min-height:65px;min-width:65px;width:65px;flex-shrink:0"><div class="placeholder-inner" style="font-size:1.4rem"><div class="ph-icon">🚂</div></div></div>
+                </div>
+                <div class="ep-content">
+                  <h4 class="ep-headline">36 Hours in Lisbon: Fado, Pastéis de Nata and a City Transforming</h4>
+                  <div class="byline"><span>By <a href="#">Ingrid K. Williams</a></span></div>
+                </div>
+              </article>
+              <div class="ts-divider"></div>
+              <article class="ep-item">
+                <div class="ep-image">
+                  <div class="img-placeholder" style="display:flex;min-height:65px;min-width:65px;width:65px;flex-shrink:0"><div class="placeholder-inner" style="font-size:1.4rem"><div class="ph-icon">📚</div></div></div>
+                </div>
+                <div class="ep-content">
+                  <h4 class="ep-headline">The 10 Best Books of the Year So Far, According to Our Critics</h4>
+                  <div class="byline"><span>By <a href="#">Parul Sehgal</a></span></div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Games promo -->
+          <div class="sidebar-promo games-promo">
+            <div class="sp-header">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><line x1="12" y1="12" x2="12" y2="16"/><line x1="10" y1="14" x2="14" y2="14"/></svg>
+              <span class="sp-title">NYT Games</span>
+            </div>
+            <div class="games-list">
+              <a href="#" class="game-link">
+                <div class="game-icon wordle-icon">W</div>
+                <div class="game-info">
+                  <div class="game-name">Wordle</div>
+                  <div class="game-desc">Daily word puzzle</div>
+                </div>
+                <svg class="game-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9,18 15,12 9,6"/></svg>
+              </a>
+              <a href="#" class="game-link">
+                <div class="game-icon connections-icon">C</div>
+                <div class="game-info">
+                  <div class="game-name">Connections</div>
+                  <div class="game-desc">Group words by theme</div>
+                </div>
+                <svg class="game-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9,18 15,12 9,6"/></svg>
+              </a>
+              <a href="#" class="game-link">
+                <div class="game-icon mini-icon">M</div>
+                <div class="game-info">
+                  <div class="game-name">The Mini</div>
+                  <div class="game-desc">Quick crossword</div>
+                </div>
+                <svg class="game-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9,18 15,12 9,6"/></svg>
+              </a>
+              <a href="#" class="game-link">
+                <div class="game-icon spelling-icon">B</div>
+                <div class="game-info">
+                  <div class="game-name">Spelling Bee</div>
+                  <div class="game-desc">How many words can you find?</div>
+                </div>
+                <svg class="game-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9,18 15,12 9,6"/></svg>
+              </a>
+            </div>
+          </div>
+
+        </aside><!-- end sidebar -->
+      </div><!-- end content-row -->
+
+      <!-- LIFESTYLE SECTION -->
+      <section class="lifestyle-section full-width-section" aria-label="Lifestyle">
+        <div class="section-header">
+          <h2 class="section-title">Well &amp; Lifestyle</h2>
+          <a href="#" class="section-more">More in Lifestyle »</a>
+        </div>
+        <div class="five-col-grid">
+          <article class="fcg-item">
+            <div class="img-placeholder" style="display:flex;min-height:150px"><div class="placeholder-inner"><div class="ph-icon">🥗</div></div></div>
+            <a href="#" class="section-tag">Food</a>
+            <h3 class="fcg-headline">The Anti-Diet: A New Way of Thinking About What We Eat</h3>
+            <div class="byline"><span>By <a href="#">Alice Waters</a></span></div>
+          </article>
+          <article class="fcg-item">
+            <div class="img-placeholder" style="display:flex;min-height:150px"><div class="placeholder-inner"><div class="ph-icon">🧘</div></div></div>
+            <a href="#" class="section-tag">Well</a>
+            <h3 class="fcg-headline">Why Sleep Scientists Say You Should Never Hit Snooze</h3>
+            <div class="byline"><span>By <a href="#">Christina Caron</a></span></div>
+          </article>
+          <article class="fcg-item">
+            <div class="img-placeholder" style="display:flex;min-height:150px"><div class="placeholder-inner"><div class="ph-icon">🏠</div></div></div>
+            <a href="#" class="section-tag">Real Estate</a>
+            <h3 class="fcg-headline">The Suburbs Are Back — and They Look Nothing Like Before</h3>
+            <div class="byline"><span>By <a href="#">Deborah Acosta</a></span></div>
+          </article>
+          <article class="fcg-item">
+            <div class="img-placeholder" style="display:flex;min-height:150px"><div class="placeholder-inner"><div class="ph-icon">✈️</div></div></div>
+            <a href="#" class="section-tag">Travel</a>
+            <h3 class="fcg-headline">The 52 Places to Go in 2026</h3>
+            <div class="byline"><span>By <a href="#">The New York Times</a></span></div>
+          </article>
+          <article class="fcg-item">
+            <div class="img-placeholder" style="display:flex;min-height:150px"><div class="placeholder-inner"><div class="ph-icon">👗</div></div></div>
+            <a href="#" class="section-tag">Style</a>
+            <h3 class="fcg-headline">Fashion Week Takeaways: What the Runway Tells Us About Our Moment</h3>
+            <div class="byline"><span>By <a href="#">Vanessa Friedman</a></span></div>
+          </article>
+        </div>
+      </section>
+
+      <div class="section-bottom-rule"></div>
+
+      <!-- COOKING PROMO -->
+      <section class="cooking-promo-section">
+        <div class="cps-content">
+          <div class="cps-icon">🍴</div>
+          <div class="cps-text">
+            <h2 class="cps-title">NYT Cooking</h2>
+            <p class="cps-desc">Over 20,000 recipes from the world's best food journalists and chefs. Free for subscribers.</p>
+          </div>
+          <div class="cps-recipes">
+            <a href="#" class="recipe-card">
+              <div class="img-placeholder" style="display:flex;min-height:80px;min-width:80px;width:80px;flex-shrink:0"><div class="placeholder-inner"><div class="ph-icon">🍝</div></div></div>
+              <div class="rc-name">One-Pot Pasta Primavera</div>
+            </a>
+            <a href="#" class="recipe-card">
+              <div class="img-placeholder" style="display:flex;min-height:80px;min-width:80px;width:80px;flex-shrink:0"><div class="placeholder-inner"><div class="ph-icon">🍰</div></div></div>
+              <div class="rc-name">Classic Lemon Tart</div>
+            </a>
+            <a href="#" class="recipe-card">
+              <div class="img-placeholder" style="display:flex;min-height:80px;min-width:80px;width:80px;flex-shrink:0"><div class="placeholder-inner"><div class="ph-icon">🥘</div></div></div>
+              <div class="rc-name">Chicken Tagine with Olives</div>
+            </a>
+          </div>
+          <a href="#" class="cps-btn">Explore Recipes →</a>
+        </div>
+      </section>
+
+    </div><!-- end content-wrapper -->
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="footer-logo">
+        <a href="#" class="footer-logo-link">The New York Times</a>
+      </div>
+      <a href="#" class="footer-top-link">Go to Home Page »</a>
+    </div>
+
+    <div class="footer-nav">
+      <div class="footer-col">
+        <h4 class="footer-col-title">NEWS</h4>
+        <ul class="footer-col-list">
+          <li><a href="#">Home Page</a></li>
+          <li><a href="#">World</a></li>
+          <li><a href="#">U.S.</a></li>
+          <li><a href="#">Politics</a></li>
+          <li><a href="#">New York</a></li>
+          <li><a href="#">Business</a></li>
+          <li><a href="#">Tech</a></li>
+          <li><a href="#">Science</a></li>
+          <li><a href="#">Sports</a></li>
+          <li><a href="#">Obituaries</a></li>
+          <li><a href="#">Today's Paper</a></li>
+          <li><a href="#">Corrections</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-col-title">OPINION</h4>
+        <ul class="footer-col-list">
+          <li><a href="#">Today's Opinion</a></li>
+          <li><a href="#">Op-Ed Columnists</a></li>
+          <li><a href="#">Editorials</a></li>
+          <li><a href="#">Op-Ed Contributors</a></li>
+          <li><a href="#">Letters</a></li>
+          <li><a href="#">Sunday Review</a></li>
+          <li><a href="#">Video: Opinion</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-col-title">ARTS</h4>
+        <ul class="footer-col-list">
+          <li><a href="#">Today's Arts</a></li>
+          <li><a href="#">Art &amp; Design</a></li>
+          <li><a href="#">Books</a></li>
+          <li><a href="#">Dance</a></li>
+          <li><a href="#">Movies</a></li>
+          <li><a href="#">Music</a></li>
+          <li><a href="#">N.Y.C. Events Guide</a></li>
+          <li><a href="#">Television</a></li>
+          <li><a href="#">Theater</a></li>
+          <li><a href="#">Video: Arts</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-col-title">LIVING</h4>
+        <ul class="footer-col-list">
+          <li><a href="#">Automobiles</a></li>
+          <li><a href="#">Games</a></li>
+          <li><a href="#">Cooking</a></li>
+          <li><a href="#">Fashion &amp; Style</a></li>
+          <li><a href="#">Health</a></li>
+          <li><a href="#">Jobs</a></li>
+          <li><a href="#">Magazine</a></li>
+          <li><a href="#">Real Estate</a></li>
+          <li><a href="#">T Magazine</a></li>
+          <li><a href="#">Travel</a></li>
+          <li><a href="#">Weddings</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-col-title">MORE</h4>
+        <ul class="footer-col-list">
+          <li><a href="#">Reader Center</a></li>
+          <li><a href="#">Wirecutter</a></li>
+          <li><a href="#">Live Events</a></li>
+          <li><a href="#">The Learning Network</a></li>
+          <li><a href="#">Tools &amp; Services</a></li>
+          <li><a href="#">Multimedia</a></li>
+          <li><a href="#">Photography</a></li>
+          <li><a href="#">Video</a></li>
+          <li><a href="#">Newsletters</a></li>
+          <li><a href="#">TimesMachine</a></li>
+          <li><a href="#">NYT Store</a></li>
+          <li><a href="#">Times Journeys</a></li>
+          <li><a href="#">Manage My Account</a></li>
+        </ul>
+      </div>
+      <div class="footer-col footer-col-sub">
+        <h4 class="footer-col-title">SUBSCRIBE</h4>
+        <ul class="footer-sub-list">
+          <li><a href="#" class="footer-sub-link">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            Home Delivery
+          </a></li>
+          <li><a href="#" class="footer-sub-link">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg>
+            Digital Subscriptions
+          </a></li>
+          <li><a href="#" class="footer-sub-link">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><line x1="12" y1="12" x2="12" y2="16" stroke="white"/><line x1="10" y1="14" x2="14" y2="14" stroke="white"/></svg>
+            Games
+          </a></li>
+          <li><a href="#" class="footer-sub-link">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.3 5.71a.996.996 0 0 0-1.41 0L12 10.59 7.11 5.7A.996.996 0 1 0 5.7 7.11L10.59 12 5.7 16.89a.996.996 0 1 0 1.41 1.41L12 13.41l4.89 4.89a.996.996 0 1 0 1.41-1.41L13.41 12l4.89-4.89c.38-.38.38-1.02 0-1.4z"/></svg>
+            Cooking
+          </a></li>
+        </ul>
+        <div class="footer-sub-divider"></div>
+        <ul class="footer-col-list footer-col-list-sm">
+          <li><a href="#">Email Newsletters</a></li>
+          <li><a href="#">Corporate Subscriptions</a></li>
+          <li><a href="#">Education Rate</a></li>
+        </ul>
+        <div class="footer-sub-divider"></div>
+        <ul class="footer-col-list footer-col-list-sm">
+          <li><a href="#">Mobile Applications</a></li>
+          <li><a href="#">Replica Edition</a></li>
+          <li><a href="#">International</a></li>
+          <li><a href="#">Canada</a></li>
+          <li><a href="#">Español</a></li>
+          <li><a href="#">中文网</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-bottom-inner">
+        <span class="footer-copy">© 2026 The New York Times Company</span>
+        <nav class="footer-legal-nav" aria-label="Legal">
+          <a href="#">NYTCo</a>
+          <a href="#">Contact Us</a>
+          <a href="#">Accessibility</a>
+          <a href="#">Work with us</a>
+          <a href="#">Advertise</a>
+          <a href="#">T Brand Studio</a>
+          <a href="#">Your Ad Choices</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Terms of Sale</a>
+          <a href="#">Site Map</a>
+          <a href="#">Canada</a>
+          <a href="#">International</a>
+          <a href="#">Help</a>
+          <a href="#">Subscriptions</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to top -->
+  <button class="scroll-top-btn" id="scroll-top" aria-label="Back to top">↑</button>
+
+  <script src="scripts/main.js"></script>
+</body>
+</html>
