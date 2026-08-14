@@ -1,17 +1,11 @@
-import { defineConfig } from 'next'
-import prism from '@prisma/client'
-
-export default defineConfig({
+/** @type {import('next').NextConfig} */
+const nextConfig = {
   reactStrictMode: true,
   experimental: {
-    firestore: true,
+    // Cap the build worker pool. Without this, Next sizes it from host
+    // memory/cores and OOM-kills builds in memory-constrained environments.
+    cpus: 2,
   },
-  modules: [
-    {
-      name: 'prisma',
-      config: {
-        schema: './prisma/schema.sql',
-      },
-    },
-  ],
-})
+}
+
+module.exports = nextConfig

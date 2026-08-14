@@ -1,19 +1,37 @@
 import { NextResponse } from 'next/server'
 import { prisma } from '@/lib/prisma'
+import { demoLiveUpdates } from '@/lib/demo'
 
+export const dynamic = 'force-dynamic'
+
+/** GET /api/live — the latest live updates (with demo fallback). */
 export async function GET() {
   try {
-    const articles = await prisma.liveUpdate.findMany({
+    const updates = await prisma.liveUpdate.findMany({
       orderBy: { publishedAt: 'desc' },
-      take: 20,
-      include: { author: true, category: true }
+      take: 30,
+      include: { author: { select: { name: true } }, category: { select: { name: true } } },
     })
-
-    return NextResponse.json({ articles })
-  } catch (error) {
-    return NextResponse.json(
-      { error: 'Failed to fetch live updates' },
-      { status: 500 }
-    )
+    return NextResponse.json({
+      updates: updates.map((row) => ({
+        id: row.id,
+        content: row.content,
+        publishedAt: row.publishedAt,
+        author: row.author.name,
+        category: row.category.name,
+      })),
+    })
+  } catch {
+    return NextResponse.json({
+      updates: demoLiveUpdates.map((row) => ({
+        id: row.id,
+        content: row.content,
+        publishedAt: new Date(`2026-08-13T${row.time.replace(' ', '')}:00`),
+        author: row.author,
+        category: row.category,
+        pinned: row.pinned ?? false,
+      })),
+      demo: true,
+    })
   }
 }

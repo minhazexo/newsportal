@@ -2,34 +2,143 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Custom colors */
+/* ============================================================
+   News Portal — Design tokens (ported from styles/main.css)
+   ============================================================ */
+
 :root {
-  --primary: #1a1a2e;
-  --secondary: #16213e;
-  --accent: #e94560;
-  --success: #00d68f;
-  --warning: #ffd700;
-  --danger: #ff4757;
+  /* Brand */
+  --primary: #121212;
+  --secondary: #666666;
+  --accent: #d0021b;
+
+  /* Surfaces */
+  --col-bg: #ffffff;
+  --col-bg-alt: #f7f7f5;
+  --col-bg-section: #f3f3f1;
+  --col-bg-promo: #f0f0e8;
+
+  /* Text */
+  --col-text: #121212;
+  --col-text-muted: #666666;
+  --col-text-light: #999999;
+  --col-text-tag: #666666;
+
+  /* Borders */
+  --col-rule: #e2e2e2;
+  --col-rule-dark: #ababab;
+  --col-rule-black: #121212;
+
+  /* UI */
+  --col-red: #d0021b;
+  --col-blue: #326891;
+  --col-blue-dark: #1a4d6d;
+  --col-blue-hover: #004276;
+  --col-ad-bg: #f7f7f5;
+  --col-breaking: #d0021b;
+  --col-shadow: rgba(0, 0, 0, 0.08);
 }
 
-@layer base {
-  body {
-    @apply bg-gray-50 text-gray-900 antialiased;
+/* Dark mode — system preference */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --primary: #e8e8e4;
+    --secondary: #a0a0a0;
+    --accent: #e85d5d;
+    --col-bg: #0f0f0f;
+    --col-bg-alt: #1a1a1a;
+    --col-bg-section: #1e1e1e;
+    --col-bg-promo: #1e1e1b;
+    --col-text: #e8e8e4;
+    --col-text-muted: #a0a0a0;
+    --col-text-light: #717171;
+    --col-text-tag: #a0a0a0;
+    --col-rule: #2e2e2e;
+    --col-rule-dark: #444444;
+    --col-rule-black: #e8e8e4;
+    --col-red: #e85d5d;
+    --col-blue: #5b9ec7;
+    --col-blue-dark: #79b8e0;
+    --col-blue-hover: #79b8e0;
+    --col-ad-bg: #1c1c1c;
+    --col-shadow: rgba(0, 0, 0, 0.4);
   }
-  h1, h2, h3, h4, h5, h6 {
-    @apply text-gray-800 font-bold;
-  }
+}
+
+/* Dark mode — explicit toggle */
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --primary: #e8e8e4;
+  --secondary: #a0a0a0;
+  --accent: #e85d5d;
+  --col-bg: #0f0f0f;
+  --col-bg-alt: #1a1a1a;
+  --col-bg-section: #1e1e1e;
+  --col-bg-promo: #1e1e1b;
+  --col-text: #e8e8e4;
+  --col-text-muted: #a0a0a0;
+  --col-text-light: #717171;
+  --col-text-tag: #a0a0a0;
+  --col-rule: #2e2e2e;
+  --col-rule-dark: #444444;
+  --col-rule-black: #e8e8e4;
+  --col-red: #e85d5d;
+  --col-blue: #5b9ec7;
+  --col-blue-dark: #79b8e0;
+  --col-blue-hover: #79b8e0;
+  --col-ad-bg: #1c1c1c;
+  --col-shadow: rgba(0, 0, 0, 0.4);
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+}
+
+/* ============================================================
+   Base
+   ============================================================ */
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background: var(--col-bg);
+  color: var(--col-text);
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
 }
 
 /* Focus states */
 *:focus-visible {
-  outline: 2px solid --primary;
+  outline: 2px solid var(--col-blue);
   outline-offset: 2px;
 }
 
-/* Responsive adjustments */
-@media (max-width: 768px) {
-  .container {
-    padding: 1rem;
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
   }
 }

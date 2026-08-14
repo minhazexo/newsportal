@@ -1,64 +1,72 @@
 # Environment Variables
 
-This project uses environment variables for configuration. Below is a reference of all available variables and their purpose.
+Reference of every variable the app reads, grouped by feature. Secrets live in
+the project's env files / Keys tab — never commit real values.
 
-## Core Configuration
+## Core
 
-| Variable | Description | Example |
-|----------|-------------|---------|
-| `DATABASE_URL` | Database connection string (Prisma) | `postgresql://USER:PASSWORD@HOST:PORT/DATABASE?schema=public` |
-| `NEXT_PUBLIC_SITE_URL` | Base URL of the application | `https://www.mynewsportal.com` |
-| `NEXTAUTH_SECRET` | Secret key for NextAuth | `super-secret-string` |
-| `NEXTAUTH_URL` | Full URL to the application (used by NextAuth) | `https://www.mynewsportal.com` |
-| `STRIPE_SECRET_KEY` | Stripe secret key for payments | `sk_test_...` |
-| `STRIPE_WEBHOOK_SECRET` | Webhook signing secret for Stripe | `whsec_...` |
-| `SUPABASE_URL` | Supabase project URL | `https://xyz.supabase.co` |
-| `SUPABASE_ANON_KEY` | Supabase anonymous key | `eyJhbGciOi...` |
-| `SUPABASE_SERVICE_ROLE_KEY` | Supabase service role key | `Bearer eyJ...` |
-| `UPSTASH_REDIS_REST_URL` | Upstash Redis REST endpoint | `https://xxx.us.cache.amazonaws.elastaicache.com` |
-| `UPSTASH_REDIS_REST_TOKEN` | Upstash Redis authentication token | `defaultkey` |
-| `LLM_PROVIDER_API_KEY` | (Optional) API key for AI services | `sk_...` |
-| `NODE_ENV` | Node environment (`development`, `production`, `test`) | `production` |
+| Variable | Required | Description |
+|----------|----------|-------------|
+| `DATABASE_URL` | Yes | PostgreSQL connection string (Prisma). Without it the app runs in demo mode. |
+| `NEXTAUTH_SECRET` | Yes | Secret for signing NextAuth JWT sessions (`openssl rand -base64 32`). |
+| `NEXTAUTH_URL` | Yes (prod) | Public base URL for the app (used for OAuth callbacks + CSRF). |
 
-## Security Best Practices
+## Auth providers (optional — each enables its button)
 
-1. **Never commit real secrets** – Use `.env.example` to document required variables.
-2. **Prefix sensitive env vars** with `NEXT_PUBLIC_` only if they need to be exposed to the browser.
-3. **Rotate secrets regularly** – Especially `NEXTAUTH_SECRET` and database credentials.
-4. **Restrict database access** – Use network isolation or VPC peering for production databases.
+| Variable | Description |
+|----------|-------------|
+| `GOOGLE_CLIENT_ID` | Google OAuth client id (credentials provider stays available regardless) |
+| `GOOGLE_CLIENT_SECRET` | Google OAuth client secret |
+| `GITHUB_ID` | GitHub OAuth app id |
+| `GITHUB_SECRET` | GitHub OAuth app secret |
 
-## Example `.env` File
+## Payments (Stripe paywall)
 
-Create a `.env` file in the project root (this file should **NOT** be committed to version control):
+| Variable | Description |
+|----------|-------------|
+| `STRIPE_SECRET_KEY` | Server key (`sk_test_…` / `sk_live_…`). Enables checkout. |
+| `STRIPE_WEBHOOK_SECRET` | Webhook signing secret (`whsec_…`) for `/api/subscriptions/webhook`. |
+| `STRIPE_PRICE_DIGITAL` | Price ID for the Digital plan (create in Stripe → Products). |
+| `STRIPE_PRICE_PREMIUM` | Price ID for the Premium plan. |
 
-```env
-# Database
-DATABASE_URL="postgresql://user:password@localhost:5432/mydb?schema=public"
+## Media storage (Supabase)
 
-# Application
-NEXT_PUBLIC_SITE_URL="https://www.mynewsportal.com"
-NODE_ENV="production"
+| Variable | Description |
+|----------|-------------|
+| `NEXT_PUBLIC_SUPABASE_URL` | Supabase project URL (browser-safe). |
+| `NEXT_PUBLIC_SUPABASE_ANON_KEY` | Supabase anon key (browser-safe). |
+| `SUPABASE_URL` | Same project URL (server-side alias). |
+| `SUPABASE_ANON_KEY` | Anon key (server-side alias). |
+| `SUPABASE_SERVICE_ROLE_KEY` | **Secret** — powers `/api/upload` (bucket auto-creation). |
+| `SUPABASE_STORAGE_BUCKET` | Bucket name for uploads. Defaults to `news-media`. |
 
-# Authentication
-NEXTAUTH_SECRET="a-very-long-random-secret-string"
-NEXTAUTH_URL="${NEXT_PUBLIC_SITE_URL}"
+## Web push notifications (optional)
 
-# Payments
-STRIPE_SECRET_KEY="sk_test_..."
-STRIPE_WEBHOOK_SECRET="whsec_..."
+| Variable | Description |
+|----------|-------------|
+| `NEXT_PUBLIC_WEB_PUSH_VAPID_PUBLIC_KEY` | VAPID public key (browser). Enables the push opt-in button. |
+| `WEB_PUSH_VAPID_PRIVATE_KEY` | VAPID private key (server). |
 
-# Supabase
-SUPABASE_URL="https://xyz.supabase.co"
-SUPABASE_ANON_KEY="eyJhbGci..."
-SUPABASE_SERVICE_ROLE_KEY="Bearer xxx"
+## Site
 
-# Redis (Caching)
-UPSTASH_REDIS_REST_URL="https://xxx.redis.ест.aws.fastly.net"
-UPSTASH_REDIS_REST_TOKEN="your-redis-token"
+| Variable | Description |
+|----------|-------------|
+| `NEXT_PUBLIC_SITE_URL` | Canonical site URL used by `sitemap.xml`, `robots.txt`, RSS and OG tags. |
+| `NODE_ENV` | `development` / `production` / `test`. |
 
-# File Storage
-SUPABASE_STORAGE_BUCKET="my-news-media-bucket"
+## Not used by the current code (kept from the original scaffold)
 
-# Feature Flags
-ENABLE_HLS_STREAMING="true"
-ENABLE_WEB_PUSH="true"
+`UPSTASH_REDIS_REST_URL`, `UPSTASH_REDIS_REST_TOKEN`, `LLM_PROVIDER_API_KEY` —
+reserved for caching/AI features; nothing reads them yet.
+
+## Notes
+
+- `DATABASE_URL` points at the Supabase **session pooler** (port 5432) using a
+  dedicated `news_app.<project-ref>` role created for this app — it is set and
+  verified working in this workspace. On a fresh deployment, point it at your
+  own Supabase pooled connection string (`postgresql://postgres.<ref>:<password>@aws-0-<region>.pooler.supabase.com:5432/postgres`).
+- `scripts/rebuild-db.mjs` recreates the schema + demo seed through the
+  Supabase Management API, so a fresh project can be provisioned without a
+  direct DB connection.
+- Prefix with `NEXT_PUBLIC_` **only** for values the browser must see (Supabase
+  URL/anon, VAPID public key, site URL).

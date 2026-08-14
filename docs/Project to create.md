@@ -167,3 +167,35 @@ CODING STANDARDS
 - Clean comments only where necessary
 
 Finally, generate the full implementation step-by-step, starting with the project structure and Prisma schema.
+
+---
+
+# Build Status
+
+Implemented in the `newsportal` repository. Backed by a seeded Supabase
+Postgres (schema migrated, demo content live); demo fallbacks keep the app
+usable if the database is ever unreachable.
+
+| Section | Status | Notes |
+|---------|--------|-------|
+| 1. Homepage | ✅ | Masthead, breaking banner, top stories, opinion, sections, sidebar, newsletter, mega-footer, dark mode, search overlay |
+| 2. Article page | ✅ | Metadata + JSON-LD, auto-play video, reading progress, text-to-speech, save/bookmark, share bar, related stories, moderated comments |
+| 3. Video posts | ✅ | `components/AutoPlayVideo.tsx` — IntersectionObserver 0.5 threshold, HLS.js + native fallback, mute toggle, lazy source |
+| 4. Live blog | ✅ | `/live` page (auto-refresh), `/api/live`, `/api/live/[slug]` |
+| 5. User system | ✅ | Credentials + optional Google/GitHub, profile (saved, history, email prefs), reading-history recording |
+| 6. Subscription & paywall | ✅ | Metered paywall (5 free/mo, cookie-based), Stripe checkout + webhook, tiers, subscriber-only articles |
+| 7. Admin / newsroom CMS | ✅ | `/admin` dashboard, article editor (draft/published/scheduled, media upload, SEO fields), categories, comment moderation, role-guarded (Admin/Editor/Author) |
+| 8. SEO & performance | ✅ | Dynamic metadata, OG/Twitter, JSON-LD NewsArticle, sitemap.xml, robots.txt, RSS (/feed.xml), server components |
+| 9. Search | ✅ | `/api/search` with demo fallback + header search overlay suggestions |
+| 10. Notifications | 🟡 | In-app notification feed + admin broadcast + web-push opt-in (needs VAPID keys to fully activate) |
+| 11. Security | 🟡 | Role-based access control, zod validation, rate limiting on auth/comments/newsletter, session-based APIs. Web push/Upstash rate limiting are the remaining hardening. |
+| Database schema | ✅ | User, Category, Article (status/SEO fields), Tag, Comment, Subscription, Bookmark, Reading, LiveUpdate, NewsletterSubscriber, MediaAsset, Notification, PushSubscription |
+| API endpoints | ✅ | `/api/articles`, `/api/articles/[slug]`, `/api/categories`, `/api/search`, `/api/comments`, `/api/bookmarks`, `/api/live`, `/api/live/[slug]`, `/api/upload`, `/api/subscriptions*`, `/api/newsletter`, `/api/notifications*`, `/api/admin/*` |
+| Deliverables | ✅ | Folder structure, Prisma schema, seed script, env template, reusable components, auto-play video, admin pages, README + setup steps. (SQL migration is generated on first `prisma migrate dev`.) |
+
+### Known follow-ups
+
+- `DATABASE_URL` is wired to a seeded Supabase Postgres with a dedicated `news_app` role; for fresh deployments run `prisma migrate dev && npm run seed` (or `scripts/rebuild-db.mjs <token> <ref>`)
+- Add VAPID keys to activate web push; add `STRIPE_PRICE_*` ids to activate checkout
+- Swap the in-memory rate limiter for Upstash Redis when deploying multiple instances
+- Comments are held for moderation by default; wire email notifications for new comments via a transactional email provider
